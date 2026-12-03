@@ -12,13 +12,13 @@ void setup() {
 void loop() {
   for(int i=0 ; i<=3 ; i++){
   digitalWrite(led[i], LOW);
-  delay(200);
+  delay(50);
   digitalWrite(led[i], HIGH);
   delay(200);
   }
   for(int i=3 ; i>=0 ; i--){
   digitalWrite(led[i], LOW);
-  delay(200);
+  delay(50);
   digitalWrite(led[i], HIGH);
   delay(200);
   }
